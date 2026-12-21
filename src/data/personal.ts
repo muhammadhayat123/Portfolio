@@ -1,3 +1,5 @@
+import profile from "../../public/images/profile.png";
+
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://muhammad-portfolio.vercel.app").replace(/\/$/, "");
 
 export const personal = {
@@ -12,7 +14,7 @@ export const personal = {
   githubUser: "muhammadhayat123",
   linkedin: "https://www.linkedin.com/in/muhammad-911263316",
   resume: "/resume/Muhammad-Software-Engineer-Resume.pdf",
-  photo: "/images/profile-cutout.png",
+  photo: profile,
   availability: "Open to full-time & remote opportunities",
   intro:
     "I build production-ready backends, full-stack web platforms and AI-powered automation — from FastAPI services and real-time dashboards to LLM agents that take real work off people's plates.",
