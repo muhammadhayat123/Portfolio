@@ -12,7 +12,7 @@ export const personal = {
   phoneHref: "tel:+923183608176",
   github: "https://github.com/muhammadhayat123",
   githubUser: "muhammadhayat123",
-  linkedin: "https://www.linkedin.com/in/muhammad-911263316",
+  linkedin: "https://www.linkedin.com/in/muhammad-ali-hayat-911263316",
   resume: "/resume/Muhammad-Software-Engineer-Resume.pdf",
   photo: profile,
   availability: "Open to full-time & remote opportunities",

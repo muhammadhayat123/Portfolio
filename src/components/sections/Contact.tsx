@@ -65,7 +65,7 @@ export function Contact() {
   const contactItems = [
     { icon: Mail, label: "Email", value: personal.email, href: `mailto:${personal.email}` },
     { icon: Phone, label: "Phone", value: personal.phone, href: personal.phoneHref },
-    { icon: LinkedinIcon, label: "LinkedIn", value: "in/muhammad-911263316", href: personal.linkedin },
+    { icon: LinkedinIcon, label: "LinkedIn", value: "in/muhammad-ali-hayat-911263316", href: personal.linkedin },
     { icon: GithubIcon, label: "GitHub", value: `@${personal.githubUser}`, href: personal.github },
     { icon: MapPin, label: "Location", value: personal.location },
   ];
